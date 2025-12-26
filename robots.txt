@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://easy-guide-chi.vercel.app/sitemap.xml
